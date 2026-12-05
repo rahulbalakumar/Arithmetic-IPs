@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sat Dec  5 09:10:36 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : run02_restoring_W128
+Top-level Entity Name : div_top
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 705 / 22,320 ( 3 % )
+    Total combinational functions : 700 / 22,320 ( 3 % )
+    Dedicated logic registers : 394 / 22,320 ( 2 % )
+Total registers : 394
+Total pins : 6 / 154 ( 4 % )
+Total virtual pins : 512
+Total memory bits : 0 / 608,256 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 132 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )

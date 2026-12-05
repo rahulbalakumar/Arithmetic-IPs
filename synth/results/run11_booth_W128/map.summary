@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sat Dec  5 09:23:03 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : run11_booth_W128
+Top-level Entity Name : booth_mul_unsigned_reg
+Family : Cyclone IV E
+Total logic elements : 35,923
+    Total combinational functions : 35,667
+    Dedicated logic registers : 512
+Total registers : 512
+Total pins : 1
+Total virtual pins : 512
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
