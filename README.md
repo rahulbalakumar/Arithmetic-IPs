@@ -17,10 +17,12 @@ No need for gate level optimization.
 
 | Folder | IP | Structure | Status |
 |---|---|---|---|
-| `Booth Multiplier/` | Multiplier, performance | Radix-4 Booth + recursive Wallace (3:2) tree | Verified at WIDTH = 8 |
-| `Restoring Divider/` | Divider, cost | Restoring division, one subtractor reused per bit; latency WIDTH+1 | Verified at WIDTH = 8 and 128 |
-| `SRT Divider/` | Divider, performance | Normalised radix-2 SRT, digits {-1, 0, +1}; latency s+4 | Verified at WIDTH = 8 and 128 |
-| `Matrix Multiplier Maximum Performance/` | Matrix multiply | Parametrized NxN systolic array | Verified at N = 2 and 3 |
+| `Shift Add Multiplier/` | Multiplier, cost | Shift-add, one adder reused per bit; latency WIDTH+1 | Verified at WIDTH = 8 to 128 |
+| `Booth Multiplier/` | Multiplier, performance | Radix-4 Booth + recursive Wallace (3:2) tree; unsigned wrapper `booth_mul_unsigned` | Verified at WIDTH = 8 to 128 |
+| `Restoring Divider/` | Divider, cost | Restoring division, one subtractor reused per bit; latency WIDTH+1 | Verified at WIDTH = 8 to 128 |
+| `SRT Divider/` | Divider, performance | Normalised radix-2 SRT, digits {-1, 0, +1}; latency s+5 | Verified at WIDTH = 8 to 128 |
+| `Matrix Multiplier Maximum Performance/` | Matrix multiply | NxN output-stationary systolic array; latency 3N-2 | Verified at N = 3, 5, 7 |
+| `synth/` | Synthesis setup | Shared 4 ns clock constraint, registered Booth wrapper | — |
 | `archive/` | Earlier versions | Kept for reference | Superseded |
 
 Each folder has its own README with the design, interface and verification results.
