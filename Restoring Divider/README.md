@@ -73,6 +73,19 @@ The testbench was checked by deliberately breaking the datapath (`<=` changed to
 
 Unit testbenches: `tb_div_ctrl` (latency + SVA assertions on `done`/`busy`/`LOAD`), `tb_div_datapath` (corner sweep).
 
+## Synthesis Results
+
+Cyclone IV E EP4CE22F17C6 (DE0-Nano), Quartus Prime 25.1std Lite, 4 ns target, Fmax from the Slow 1200mV 85C model. See [synth/results/README.md](../synth/results/README.md) for the full setup.
+
+| Width | LEs | Registers | Fmax (MHz) | Latency (cycles) | Time per divide (ns) | Critical path |
+|---|---|---|---|---|---|---|
+| 32 | 187 | 104 | 212.45 | 33 | 155.33 | `r_reg` → 33-bit trial subtraction and select → `r_reg` |
+| 128 | 705 | 394 | 93.80 | 129 | 1375.27 | `shift_reg[127]` → 129-bit trial subtraction and select → `r_reg` |
+
+The separate comparator was removed in commit bd426f1. The quotient bit is now the inverted sign bit of the trial subtraction, so only one subtractor is left.
+
+Against the October baseline, W=32 went from 239 LEs / 144.5 MHz to 187 LEs / 212.45 MHz. That baseline used an older design and a 10 ns target, and the Quartus version and the constraint have also changed since, so this is only a rough comparison, not a clean A/B test.
+
 ## Simulation Notes
 
 Cadence Xcelium via EDA Playground. Compile order: `div_pkg.sv`, `div_ctrl.sv`, `div_datapath.sv`, `div_top.sv`.
@@ -86,5 +99,4 @@ tb/         tb_div_ctrl, tb_div_datapath, tb_div_top
 
 ## Next Steps
 
-- Synthesis at each width (LUTs, registers, Fmax) for the cost/performance comparison with the SRT divider.
-- Signed division wrapper (absolute values in, sign fix-up out), if required.
+- Signed division wrapper (absolute values in, sign fix-up out), if signed support is needed. The project uses unsigned integers.

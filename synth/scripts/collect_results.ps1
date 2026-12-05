@@ -25,6 +25,7 @@ $Runs = @(
     @{ n = 12; id = 'run12_matmul_N3';      ip = 'matrix_multiplier';   role = 'performance'; top = 'systolic_matmul'; src = 'HEAD'; p = 'N'; v = 3 }
     @{ n = 13; id = 'run13_matmul_N5';      ip = 'matrix_multiplier';   role = 'performance'; top = 'systolic_matmul'; src = 'HEAD'; p = 'N'; v = 5 }
     @{ n = 14; id = 'run14_matmul_N7';      ip = 'matrix_multiplier';   role = 'performance'; top = 'systolic_matmul'; src = 'HEAD'; p = 'N'; v = 7 }
+    @{ n = 15; id = 'run15_shiftadd_W64';   ip = 'shiftadd_multiplier'; role = 'cost';        top = 'mul_top';  src = 'HEAD'; p = 'WIDTH'; v = 64 }
 )
 
 # Latency in cycles from start to done (from the testbenches).

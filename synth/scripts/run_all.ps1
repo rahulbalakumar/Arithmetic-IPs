@@ -9,7 +9,7 @@
 # only), and copies the summaries into synth/results/<run_id>/.
 
 param(
-    [string]$Runs = '7,1,2,3,4,5,6,8,9,10,11,12,13,14',   # comma-separated run numbers
+    [string]$Runs = '7,1,2,3,4,5,6,8,9,10,11,12,13,14,15',   # comma-separated run numbers
     [string]$QuartusBin = 'C:\altera_lite\25.1std\quartus\bin64'
 )
 
@@ -58,6 +58,7 @@ $RunTable = @{
     12 = @{ id = 'run12_matmul_N3';      top = 'systolic_matmul'; p = 'N'; v = 3; files = $matmul; pins = $matPins; flow = 'compile' }
     13 = @{ id = 'run13_matmul_N5';      top = 'systolic_matmul'; p = 'N'; v = 5; files = $matmul; pins = $matPins; flow = 'compile' }
     14 = @{ id = 'run14_matmul_N7';      top = 'systolic_matmul'; p = 'N'; v = 7; files = $matmul; pins = $matPins; flow = 'compile' }
+    15 = @{ id = 'run15_shiftadd_W64';   top = 'mul_top';  p = 'WIDTH'; v = 64;  files = $shiftAdd;  pins = $mulPins;   flow = 'compile' }
 }
 
 function ConvertTo-TclPath([string]$p) { '{' + ($p -replace '\\', '/') + '}' }

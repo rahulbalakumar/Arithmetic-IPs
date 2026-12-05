@@ -19,11 +19,12 @@ To reproduce the runs, use `synth/scripts/run_all.ps1`, then `collect_results.ps
 |---|---|---|---|---|---|---|---|
 | 32 | Shift-add | 176 | 104 | 237.42 | 4.212 | 33 | 138.99 |
 | 32 | Booth | 2,519 | 128 | 90.18 | 11.089 | 1 | 11.09 |
+| 64 | Shift-add | 337 | 201 | 170.77 | 5.856 | 65 | 380.63 |
 | 64 | Booth | 9,208 | 256 | 61.87 | 16.163 | 1 | 16.16 |
 | 128 | Shift-add | 657 | 394 | 105.06 | 9.518 | 129 | 1227.87 |
 | 128 | Booth (A&S only) | 35,923 | 512 | – | – | 1 | – |
 
-There was no shift-add run at W=64. Booth W=128 is an Analysis & Synthesis estimate only: it needs 35,923 LEs, 161 % of the device.
+Booth W=128 is an Analysis & Synthesis estimate only: it needs 35,923 LEs, 161 % of the device. Shift-add W=64 is run 15, added later so the 64-bit Booth has a same-width comparison.
 
 ## Dividers: Restoring vs SRT (HEAD) vs SRT v1
 
@@ -59,8 +60,8 @@ The LZC LE counts come from `resources_by_entity.txt`.
 
 ## Critical path per run
 
-1. **Restoring W=32:** partial remainder register `r_reg` → W-bit trial subtract and select → `r_reg`
-2. **Restoring W=128:** dividend shift register MSB `shift_reg[127]` → 128-bit trial subtract and select → `r_reg`
+1. **Restoring W=32:** partial remainder register `r_reg` → 33-bit trial subtraction and select → `r_reg`
+2. **Restoring W=128:** dividend shift register MSB `shift_reg[127]` → 129-bit trial subtraction and select → `r_reg`
 3. **SRT HEAD W=32:** divisor register `b_reg` → LZC → normalising shift → normalised divisor `D`
 4. **SRT HEAD W=128:** partial remainder `V[128]` → quotient-digit select → 130-bit V ± D add → `V[129]`
 5. **SRT v1 W=32:** divisor register `b_reg` → LZC → normalising shift → `D`
@@ -73,10 +74,11 @@ The LZC LE counts come from `resources_by_entity.txt`.
 12. **Matrix N=3:** controller state register `state.IDLE` → input gating / clear → PE[0][0] multiply-accumulate → PE[0][0] `result`
 13. **Matrix N=5:** controller state register `state.FEED` → input gating / clear → PE[0][0] multiply-accumulate → PE[0][0] `result`
 14. **Matrix N=7:** controller state register `state.IDLE` → input gating / clear → PE[0][0] multiply-accumulate → PE[0][0] `result`
+15. **Shift-add W=64:** multiplier LSB `p_lo[0]` → select multiplicand → 65-bit add → `p_hi`
 
 ## Problems and observations
 
-- **Failures:** none. All 13 full compiles fitted and run 11 synthesised. As expected, run 11 would not fit at 35,923 LEs.
+- **Failures:** none. All 14 full compiles fitted and run 11 synthesised. As expected, run 11 would not fit at 35,923 LEs.
 - **Parameter check:** every virtual-pin count matches. The dividers, shift-add and Booth runs have 4 × WIDTH. The matrix runs have 210 / 555 / 1043, so ACC_W follows N.
 - **Embedded multipliers:** the matrix runs use exactly N² (9 / 25 / 49). Every other run uses 0.
 - **October baseline:**
