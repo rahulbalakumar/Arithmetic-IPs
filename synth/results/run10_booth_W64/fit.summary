@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sat Dec  5 09:16:51 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : run10_booth_W64
+Top-level Entity Name : booth_mul_unsigned_reg
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 9,208 / 22,320 ( 41 % )
+    Total combinational functions : 9,186 / 22,320 ( 41 % )
+    Dedicated logic registers : 256 / 22,320 ( 1 % )
+Total registers : 256
+Total pins : 1 / 154 ( < 1 % )
+Total virtual pins : 256
+Total memory bits : 0 / 608,256 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 132 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )

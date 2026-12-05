@@ -1,0 +1,734 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Info: *******************************************************************
+Info: Running Quartus Prime Shell
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Sat Dec  5 09:13:21 2026
+Info: Command: quartus_sh -t C:\Users\rahul\OneDrive\Documents\GitHub\Arithmetic-IPs\synth\scripts\make_and_compile.tcl run_cfg.tcl
+Info: Quartus(args): run_cfg.tcl
+Info (125061): Changed top-level design entity name to "mul_top"
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Sat Dec  5 09:13:22 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off run08_shiftadd_W128 -c run08_shiftadd_W128
+Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
+Info (12021): Found 1 design units, including 0 entities, in source file /users/rahul/onedrive/documents/github/arithmetic-ips/shift add multiplier/rtl/mul_pkg.sv
+    Info (12022): Found design unit 1: mul_pkg (SystemVerilog) File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_pkg.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/rahul/onedrive/documents/github/arithmetic-ips/shift add multiplier/rtl/mul_ctrl.sv
+    Info (12023): Found entity 1: mul_ctrl File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_ctrl.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file /users/rahul/onedrive/documents/github/arithmetic-ips/shift add multiplier/rtl/mul_datapath.sv
+    Info (12023): Found entity 1: mul_datapath File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_datapath.sv Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/rahul/onedrive/documents/github/arithmetic-ips/shift add multiplier/rtl/mul_top.sv
+    Info (12023): Found entity 1: mul_top File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 8
+Info (12127): Elaborating entity "mul_top" for the top level hierarchy
+Info (12128): Elaborating entity "mul_ctrl" for hierarchy "mul_ctrl:u_ctrl" File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 38
+Info (12128): Elaborating entity "mul_datapath" for hierarchy "mul_datapath:u_datapath" File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 49
+Info (286030): Timing-Driven Synthesis is running
+Info (144001): Generated suppressed messages file C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/synth/work/run08_shiftadd_W128/output_files/run08_shiftadd_W128.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (15717): Design contains 512 virtual pins; timing numbers associated with paths containing virtual pins are estimates
+    Info (15719): Pin "product[0]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[1]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[2]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[3]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[4]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[5]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[6]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[7]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[8]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[9]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[10]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[11]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[12]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[13]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[14]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[15]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[16]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[17]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[18]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[19]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[20]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[21]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[22]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[23]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[24]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[25]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[26]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[27]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[28]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[29]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[30]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[31]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[32]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[33]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[34]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[35]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[36]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[37]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[38]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[39]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[40]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[41]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[42]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[43]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[44]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[45]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[46]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[47]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[48]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[49]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[50]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[51]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[52]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[53]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[54]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[55]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[56]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[57]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[58]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[59]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[60]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[61]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[62]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[63]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[64]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[65]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[66]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[67]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[68]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[69]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[70]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[71]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[72]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[73]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[74]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[75]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[76]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[77]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[78]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[79]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[80]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[81]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[82]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[83]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[84]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[85]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[86]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[87]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[88]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[89]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[90]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[91]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[92]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[93]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[94]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[95]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[96]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[97]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[98]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[99]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[100]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[101]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[102]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[103]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[104]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[105]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[106]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[107]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[108]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[109]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[110]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[111]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[112]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[113]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[114]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[115]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[116]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[117]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[118]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[119]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[120]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[121]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[122]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[123]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[124]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[125]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[126]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[127]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[128]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[129]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[130]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[131]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[132]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[133]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[134]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[135]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[136]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[137]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[138]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[139]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[140]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[141]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[142]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[143]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[144]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[145]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[146]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[147]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[148]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[149]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[150]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[151]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[152]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[153]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[154]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[155]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[156]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[157]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[158]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[159]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[160]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[161]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[162]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[163]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[164]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[165]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[166]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[167]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[168]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[169]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[170]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[171]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[172]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[173]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[174]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[175]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[176]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[177]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[178]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[179]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[180]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[181]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[182]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[183]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[184]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[185]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[186]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[187]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[188]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[189]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[190]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[191]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[192]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[193]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[194]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[195]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[196]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[197]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[198]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[199]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[200]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[201]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[202]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[203]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[204]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[205]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[206]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[207]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[208]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[209]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[210]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[211]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[212]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[213]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[214]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[215]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[216]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[217]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[218]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[219]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[220]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[221]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[222]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[223]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[224]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[225]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[226]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[227]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[228]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[229]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[230]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[231]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[232]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[233]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[234]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[235]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[236]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[237]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[238]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[239]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[240]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[241]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[242]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[243]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[244]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[245]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[246]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[247]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[248]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[249]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[250]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[251]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[252]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[253]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[254]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15719): Pin "product[255]" is virtual output pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 21
+    Info (15718): Pin "multiplier[0]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[1]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[2]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[3]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[4]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[5]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[6]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[7]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[8]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[9]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[10]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[11]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[12]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[13]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[14]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[15]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[16]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[17]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[18]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[19]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[20]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[21]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[22]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[23]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[24]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[25]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[26]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[27]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[28]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[29]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[30]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[31]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[32]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[33]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[34]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[35]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[36]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[37]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[38]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[39]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[40]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[41]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[42]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[43]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[44]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[45]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[46]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[47]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[48]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[49]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[50]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[51]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[52]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[53]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[54]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[55]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[56]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[57]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[58]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[59]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[60]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[61]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[62]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[63]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[64]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[65]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[66]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[67]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[68]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[69]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[70]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[71]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[72]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[73]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[74]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[75]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[76]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[77]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[78]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[79]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[80]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[81]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[82]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[83]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[84]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[85]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[86]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[87]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[88]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[89]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[90]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[91]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[92]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[93]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[94]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[95]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[96]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[97]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[98]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[99]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[100]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[101]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[102]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[103]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[104]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[105]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[106]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[107]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[108]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[109]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[110]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[111]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[112]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[113]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[114]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[115]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[116]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[117]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[118]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[119]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[120]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[121]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[122]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[123]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[124]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[125]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[126]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplier[127]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 19
+    Info (15718): Pin "multiplicand[0]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[1]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[2]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[3]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[4]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[5]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[6]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[7]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[8]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[9]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[10]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[11]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[12]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[13]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[14]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[15]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[16]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[17]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[18]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[19]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[20]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[21]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[22]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[23]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[24]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[25]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[26]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[27]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[28]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[29]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[30]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[31]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[32]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[33]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[34]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[35]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[36]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[37]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[38]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[39]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[40]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[41]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[42]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[43]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[44]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[45]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[46]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[47]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[48]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[49]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[50]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[51]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[52]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[53]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[54]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[55]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[56]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[57]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[58]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[59]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[60]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[61]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[62]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[63]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[64]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[65]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[66]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[67]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[68]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[69]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[70]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[71]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[72]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[73]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[74]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[75]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[76]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[77]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[78]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[79]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[80]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[81]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[82]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[83]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[84]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[85]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[86]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[87]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[88]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[89]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[90]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[91]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[92]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[93]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[94]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[95]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[96]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[97]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[98]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[99]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[100]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[101]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[102]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[103]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[104]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[105]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[106]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[107]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[108]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[109]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[110]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[111]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[112]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[113]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[114]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[115]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[116]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[117]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[118]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[119]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[120]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[121]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[122]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[123]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[124]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[125]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[126]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+    Info (15718): Pin "multiplicand[127]" is virtual input pin File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 18
+Info (21057): Implemented 1174 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 3 input pins
+    Info (21059): Implemented 2 output pins
+    Info (21061): Implemented 1169 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4856 megabytes
+    Info: Processing ended: Sat Dec  5 09:13:31 2026
+    Info: Elapsed time: 00:00:09
+    Info: Total CPU time (on all processors): 00:00:22
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Sat Dec  5 09:13:32 2026
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off run08_shiftadd_W128 -c run08_shiftadd_W128
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = run08_shiftadd_W128
+Info: Revision = run08_shiftadd_W128
+Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
+Info (119006): Selected device EP4CE22F17C6 for design "run08_shiftadd_W128"
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Warning (292013): Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.
+Info (176444): Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info (176445): Device EP4CE10F17C6 is compatible
+    Info (176445): Device EP4CE6F17C6 is compatible
+    Info (176445): Device EP4CE15F17C6 is compatible
+Info (169124): Fitter converted 5 user pins into dedicated programming pins
+    Info (169125): Pin ~ALTERA_ASDO_DATA1~ is reserved at location C1
+    Info (169125): Pin ~ALTERA_FLASH_nCE_nCSO~ is reserved at location D2
+    Info (169125): Pin ~ALTERA_DCLK~ is reserved at location H1
+    Info (169125): Pin ~ALTERA_DATA0~ is reserved at location H2
+    Info (169125): Pin ~ALTERA_nCEO~ is reserved at location F16
+Warning (15714): Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Critical Warning (169085): No exact pin location assignment(s) for 5 pins of 5 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report.
+Info (332104): Reading SDC File: '../../clk.sdc'
+Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning (332169): From clk (Rise) to clk (Rise) (setup and hold)
+Info (332129): Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+Info (332111): Found 1 clocks
+    Info (332111):   Period   Clock Name
+    Info (332111): ======== ============
+    Info (332111):    4.000          clk
+Info (176353): Automatically promoted node clk~input (placed in PIN E1 (CLK1, DIFFCLK_0n)) File: C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/Shift Add Multiplier/rtl/mul_top.sv Line: 14
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G2
+Info (176233): Starting register packing
+Info (176235): Finished register packing
+    Extra Info (176219): No registers were packed into other blocks
+Info (176214): Statistics of I/O pins that need to be placed that use the same VCCIO and VREF, before I/O pin placement
+    Info (176211): Number of I/O pins in group: 4 (unused VREF, 2.5V VCCIO, 2 input, 2 output, 0 bidirectional)
+        Info (176212): I/O standards used: 2.5 V.
+Info (176215): I/O bank details before I/O pin placement
+    Info (176214): Statistics of I/O banks
+        Info (176213): I/O bank number 1 does not use VREF pins and has undetermined VCCIO pins. 5 total pin(s) used --  9 pins available
+        Info (176213): I/O bank number 2 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  16 pins available
+        Info (176213): I/O bank number 3 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  25 pins available
+        Info (176213): I/O bank number 4 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  20 pins available
+        Info (176213): I/O bank number 5 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  18 pins available
+        Info (176213): I/O bank number 6 does not use VREF pins and has undetermined VCCIO pins. 1 total pin(s) used --  12 pins available
+        Info (176213): I/O bank number 7 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  24 pins available
+        Info (176213): I/O bank number 8 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  24 pins available
+Info (171121): Fitter preparation operations ending: elapsed time is 00:00:01
+Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
+Info (170189): Fitter placement preparation operations beginning
+Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:00
+Info (170191): Fitter placement operations beginning
+Info (170137): Fitter placement was successful
+Info (170192): Fitter placement operations ending: elapsed time is 00:00:05
+Info (170193): Fitter routing operations beginning
+Info (170195): Router estimated average interconnect usage is 0% of the available device resources
+    Info (170196): Router estimated peak interconnect usage is 8% of the available device resources in the region that extends from location X10_Y0 to location X20_Y10
+Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+    Info (170201): Optimizations that may affect the design's routability were skipped
+Info (170194): Fitter routing operations ending: elapsed time is 00:00:01
+Info (11888): Total time spent on timing analysis during the Fitter is 0.47 seconds.
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:01
+Info (144001): Generated suppressed messages file C:/Users/rahul/OneDrive/Documents/GitHub/Arithmetic-IPs/synth/work/run08_shiftadd_W128/output_files/run08_shiftadd_W128.fit.smsg
+Info: Quartus Prime Fitter was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 6039 megabytes
+    Info: Processing ended: Sat Dec  5 09:13:43 2026
+    Info: Elapsed time: 00:00:11
+    Info: Total CPU time (on all processors): 00:00:22
+Info: *******************************************************************
+Info: Running Quartus Prime Assembler
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Sat Dec  5 09:13:44 2026
+Info: Command: quartus_asm --read_settings_files=off --write_settings_files=off run08_shiftadd_W128 -c run08_shiftadd_W128
+Info (115031): Writing out detailed assembly data for power analysis
+Info (115030): Assembler is generating device programming files
+Info: Quartus Prime Assembler was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4767 megabytes
+    Info: Processing ended: Sat Dec  5 09:13:45 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+Info (293026): Skipped module Power Analyzer due to the assignment FLOW_ENABLE_POWER_ANALYZER
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Sat Dec  5 09:13:46 2026
+Info: Command: quartus_sta run08_shiftadd_W128 -c run08_shiftadd_W128
+Info: qsta_default_script.tcl version: #1
+Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (332104): Reading SDC File: '../../clk.sdc'
+Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning (332169): From clk (Rise) to clk (Rise) (setup and hold)
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -5.518
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -5.518            -327.576 clk 
+Info (332146): Worst-case hold slack is 0.342
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.342               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 0.000
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.000               0.000 clk 
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning (332169): From clk (Rise) to clk (Rise) (setup and hold)
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -4.364
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -4.364            -236.567 clk 
+Info (332146): Worst-case hold slack is 0.298
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.298               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 0.000
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.000               0.000 clk 
+Info: Analyzing Fast 1200mV 0C Model
+Critical Warning (332168): The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning (332169): From clk (Rise) to clk (Rise) (setup and hold)
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -1.546
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -1.546             -45.865 clk 
+Info (332146): Worst-case hold slack is 0.178
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.178               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 0.000
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.000               0.000 clk 
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 9 warnings
+    Info: Peak virtual memory: 4900 megabytes
+    Info: Processing ended: Sat Dec  5 09:13:48 2026
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:02
+Info (293000): Quartus Prime Full Compilation was successful. 0 errors, 14 warnings
+FLOW_RESULT: run08_shiftadd_W128 rc=0

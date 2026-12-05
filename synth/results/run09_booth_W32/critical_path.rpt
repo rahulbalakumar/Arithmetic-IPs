@@ -1,0 +1,197 @@
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -7.089 
+
+Tcl Command:
+    report_timing -setup -file {C:\Users\rahul\OneDrive\Documents\GitHub\Arithmetic-IPs\synth\results\run09_booth_W32\critical_path.rpt} -npaths 1 -detail full_path
+
+Options:
+    -setup 
+    -npaths 1 
+    -detail full_path 
+    -file {C:\Users\rahul\OneDrive\Documents\GitHub\Arithmetic-IPs\synth\results\run09_booth_W32\critical_path.rpt} 
+
+Delay Model:
+    Slow 1200mV 85C Model
+
++-------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                            ;
++--------+-----------+------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node ; To Node          ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------+------------------+--------------+-------------+--------------+------------+------------+
+; -7.089 ; a_reg[9]  ; product[63]~reg0 ; clk          ; clk         ; 4.000        ; 0.269      ; 11.373     ;
++--------+-----------+------------------+--------------+-------------+--------------+------------+------------+
+
+Path #1: Setup slack is -7.089 (VIOLATED)
+===============================================================================
++----------------------------------------+
+; Path Summary                           ;
++--------------------+-------------------+
+; Property           ; Value             ;
++--------------------+-------------------+
+; From Node          ; a_reg[9]          ;
+; To Node            ; product[63]~reg0  ;
+; Launch Clock       ; clk               ;
+; Latch Clock        ; clk               ;
+; Data Arrival Time  ; 13.585            ;
+; Data Required Time ; 6.496             ;
+; Slack              ; -7.089 (VIOLATED) ;
++--------------------+-------------------+
+
++------------------------------------------------------------------------------------+
+; Statistics                                                                         ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min   ; Max   ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Setup Relationship     ; 4.000  ;       ;             ;            ;       ;       ;
+; Clock Skew             ; 0.269  ;       ;             ;            ;       ;       ;
+; Data Delay             ; 11.373 ;       ;             ;            ;       ;       ;
+; Number of Logic Levels ;        ; 11    ;             ;            ;       ;       ;
+; Physical Delays        ;        ;       ;             ;            ;       ;       ;
+;  Arrival Path          ;        ;       ;             ;            ;       ;       ;
+;   Clock                ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 3     ; 1.177       ; 53         ; 0.000 ; 1.023 ;
+;    Cell                ;        ; 3     ; 1.035       ; 47         ; 0.000 ; 0.519 ;
+;   Data                 ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 43    ; 5.864       ; 52         ; 0.000 ; 1.211 ;
+;    Cell                ;        ; 44    ; 5.310       ; 47         ; 0.000 ; 0.455 ;
+;    uTco                ;        ; 1     ; 0.199       ; 2          ; 0.199 ; 0.199 ;
+;  Required Path         ;        ;       ;             ;            ;       ;       ;
+;   Clock                ;        ;       ;             ;            ;       ;       ;
+;    IC                  ;        ; 3     ; 1.477       ; 60         ; 0.000 ; 1.329 ;
+;    Cell                ;        ; 3     ; 0.997       ; 40         ; 0.000 ; 0.516 ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                                                                                                                                                                                    ;
++----------+---------+----+------+--------+--------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location           ; Element                                                                                                                                                                                                                               ;
++----------+---------+----+------+--------+--------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; 0.000    ; 0.000   ;    ;      ;        ;                    ; launch edge time                                                                                                                                                                                                                      ;
+; 2.212    ; 2.212   ;    ;      ;        ;                    ; clock path                                                                                                                                                                                                                            ;
+;   0.000  ;   0.000 ;    ;      ;        ;                    ; source latency                                                                                                                                                                                                                        ;
+;   0.000  ;   0.000 ;    ;      ; 1      ; PIN_E1             ; clk                                                                                                                                                                                                                                   ;
+;   0.000  ;   0.000 ; RR ; IC   ; 1      ; IOIBUF_X0_Y16_N8   ; clk~input|i                                                                                                                                                                                                                           ;
+;   0.516  ;   0.516 ; RR ; CELL ; 1      ; IOIBUF_X0_Y16_N8   ; clk~input|o                                                                                                                                                                                                                           ;
+;   0.670  ;   0.154 ; RR ; IC   ; 1      ; CLKCTRL_G2         ; clk~inputclkctrl|inclk[0]                                                                                                                                                                                                             ;
+;   0.670  ;   0.000 ; RR ; CELL ; 128    ; CLKCTRL_G2         ; clk~inputclkctrl|outclk                                                                                                                                                                                                               ;
+;   1.693  ;   1.023 ; RR ; IC   ; 1      ; FF_X32_Y21_N1      ; a_reg[9]|clk                                                                                                                                                                                                                          ;
+;   2.212  ;   0.519 ; RR ; CELL ; 1      ; FF_X32_Y21_N1      ; a_reg[9]                                                                                                                                                                                                                              ;
+; 13.585   ; 11.373  ;    ;      ;        ;                    ; data path                                                                                                                                                                                                                             ;
+;   2.411  ;   0.199 ;    ; uTco ; 1      ; FF_X32_Y21_N1      ; a_reg[9]                                                                                                                                                                                                                              ;
+;   2.411  ;   0.000 ; FF ; CELL ; 73     ; FF_X32_Y21_N1      ; a_reg[9]|q                                                                                                                                                                                                                            ;
+;   3.006  ;   0.595 ; FF ; IC   ; 1      ; LCCOMB_X32_Y21_N2  ; u_mul|u_core|gen[5].u_pp_gen|pp[18]~6|datac                                                                                                                                                                                           ;
+;   3.247  ;   0.241 ; FF ; CELL ; 28     ; LCCOMB_X32_Y21_N2  ; u_mul|u_core|gen[5].u_pp_gen|pp[18]~6|combout                                                                                                                                                                                         ;
+;   4.458  ;   1.211 ; FF ; IC   ; 1      ; LCCOMB_X25_Y20_N18 ; u_mul|u_core|gen[5].u_pp_gen|pp[17]~35|datac                                                                                                                                                                                          ;
+;   4.699  ;   0.241 ; FF ; CELL ; 2      ; LCCOMB_X25_Y20_N18 ; u_mul|u_core|gen[5].u_pp_gen|pp[17]~35|combout                                                                                                                                                                                        ;
+;   5.332  ;   0.633 ; FF ; IC   ; 1      ; LCCOMB_X26_Y22_N14 ; u_mul|u_core|dut|recursive.compressing[1].compressor|Add55~1|datac                                                                                                                                                                    ;
+;   5.574  ;   0.242 ; FF ; CELL ; 2      ; LCCOMB_X26_Y22_N14 ; u_mul|u_core|dut|recursive.compressing[1].compressor|Add55~1|combout                                                                                                                                                                  ;
+;   5.791  ;   0.217 ; FF ; IC   ; 1      ; LCCOMB_X26_Y22_N28 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.compressing[1].compressor|Add57~1|datac                                                                                                                                             ;
+;   6.033  ;   0.242 ; FF ; CELL ; 2      ; LCCOMB_X26_Y22_N28 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.compressing[1].compressor|Add57~1|combout                                                                                                                                           ;
+;   6.930  ;   0.897 ; FF ; IC   ; 1      ; LCCOMB_X26_Y17_N16 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[1].compressor|Add59~0|datac                                                                                                                      ;
+;   7.172  ;   0.242 ; FF ; CELL ; 2      ; LCCOMB_X26_Y17_N16 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[1].compressor|Add59~0|combout                                                                                                                    ;
+;   7.984  ;   0.812 ; FF ; IC   ; 1      ; LCCOMB_X27_Y18_N20 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add59~1|datad                                                                                               ;
+;   8.094  ;   0.110 ; FF ; CELL ; 2      ; LCCOMB_X27_Y18_N20 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add59~1|combout                                                                                             ;
+;   8.342  ;   0.248 ; FF ; IC   ; 1      ; LCCOMB_X27_Y18_N8  ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add61~1|datab                                                                        ;
+;   8.684  ;   0.342 ; FF ; CELL ; 2      ; LCCOMB_X27_Y18_N8  ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add61~1|combout                                                                      ;
+;   8.901  ;   0.217 ; FF ; IC   ; 1      ; LCCOMB_X27_Y18_N18 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add63~0|datac                                                 ;
+;   9.143  ;   0.242 ; FF ; CELL ; 3      ; LCCOMB_X27_Y18_N18 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add63~0|combout                                               ;
+;   9.403  ;   0.260 ; FF ; IC   ; 1      ; LCCOMB_X27_Y18_N2  ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add63~0|datab                          ;
+;   9.772  ;   0.369 ; FF ; CELL ; 2      ; LCCOMB_X27_Y18_N2  ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add63~0|combout                        ;
+;   10.020 ;   0.248 ; FF ; IC   ; 1      ; LCCOMB_X27_Y18_N12 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add64~0|datab   ;
+;   10.385 ;   0.365 ; FR ; CELL ; 1      ; LCCOMB_X27_Y18_N12 ; u_mul|u_core|dut|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.recurse_inst|recursive.compressing[0].compressor|Add64~0|combout ;
+;   10.911 ;   0.526 ; RR ; IC   ; 2      ; LCCOMB_X30_Y18_N28 ; product[32]~116|dataa                                                                                                                                                                                                                 ;
+;   11.316 ;   0.405 ; RR ; CELL ; 1      ; LCCOMB_X30_Y18_N28 ; product[32]~116|cout                                                                                                                                                                                                                  ;
+;   11.316 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y18_N30 ; product[33]~118|cin                                                                                                                                                                                                                   ;
+;   11.374 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y18_N30 ; product[33]~118|cout                                                                                                                                                                                                                  ;
+;   11.374 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y17_N0  ; product[34]~120|cin                                                                                                                                                                                                                   ;
+;   11.432 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y17_N0  ; product[34]~120|cout                                                                                                                                                                                                                  ;
+;   11.432 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y17_N2  ; product[35]~122|cin                                                                                                                                                                                                                   ;
+;   11.490 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y17_N2  ; product[35]~122|cout                                                                                                                                                                                                                  ;
+;   11.490 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y17_N4  ; product[36]~124|cin                                                                                                                                                                                                                   ;
+;   11.548 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y17_N4  ; product[36]~124|cout                                                                                                                                                                                                                  ;
+;   11.548 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y17_N6  ; product[37]~126|cin                                                                                                                                                                                                                   ;
+;   11.606 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y17_N6  ; product[37]~126|cout                                                                                                                                                                                                                  ;
+;   11.606 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y17_N8  ; product[38]~128|cin                                                                                                                                                                                                                   ;
+;   11.664 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y17_N8  ; product[38]~128|cout                                                                                                                                                                                                                  ;
+;   11.664 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y17_N10 ; product[39]~130|cin                                                                                                                                                                                                                   ;
+;   11.722 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y17_N10 ; product[39]~130|cout                                                                                                                                                                                                                  ;
+;   11.722 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y17_N12 ; product[40]~132|cin                                                                                                                                                                                                                   ;
+;   11.780 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y17_N12 ; product[40]~132|cout                                                                                                                                                                                                                  ;
+;   11.780 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y17_N14 ; product[41]~134|cin                                                                                                                                                                                                                   ;
+;   11.838 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y17_N14 ; product[41]~134|cout                                                                                                                                                                                                                  ;
+;   11.838 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y17_N16 ; product[42]~136|cin                                                                                                                                                                                                                   ;
+;   11.896 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y17_N16 ; product[42]~136|cout                                                                                                                                                                                                                  ;
+;   11.896 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y17_N18 ; product[43]~138|cin                                                                                                                                                                                                                   ;
+;   11.954 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y17_N18 ; product[43]~138|cout                                                                                                                                                                                                                  ;
+;   11.954 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y17_N20 ; product[44]~140|cin                                                                                                                                                                                                                   ;
+;   12.012 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y17_N20 ; product[44]~140|cout                                                                                                                                                                                                                  ;
+;   12.012 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y17_N22 ; product[45]~142|cin                                                                                                                                                                                                                   ;
+;   12.070 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y17_N22 ; product[45]~142|cout                                                                                                                                                                                                                  ;
+;   12.070 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y17_N24 ; product[46]~144|cin                                                                                                                                                                                                                   ;
+;   12.128 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y17_N24 ; product[46]~144|cout                                                                                                                                                                                                                  ;
+;   12.128 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y17_N26 ; product[47]~146|cin                                                                                                                                                                                                                   ;
+;   12.186 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y17_N26 ; product[47]~146|cout                                                                                                                                                                                                                  ;
+;   12.186 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y17_N28 ; product[48]~148|cin                                                                                                                                                                                                                   ;
+;   12.244 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y17_N28 ; product[48]~148|cout                                                                                                                                                                                                                  ;
+;   12.244 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y17_N30 ; product[49]~150|cin                                                                                                                                                                                                                   ;
+;   12.302 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y17_N30 ; product[49]~150|cout                                                                                                                                                                                                                  ;
+;   12.302 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y16_N0  ; product[50]~152|cin                                                                                                                                                                                                                   ;
+;   12.360 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y16_N0  ; product[50]~152|cout                                                                                                                                                                                                                  ;
+;   12.360 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y16_N2  ; product[51]~154|cin                                                                                                                                                                                                                   ;
+;   12.418 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y16_N2  ; product[51]~154|cout                                                                                                                                                                                                                  ;
+;   12.418 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y16_N4  ; product[52]~156|cin                                                                                                                                                                                                                   ;
+;   12.476 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y16_N4  ; product[52]~156|cout                                                                                                                                                                                                                  ;
+;   12.476 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y16_N6  ; product[53]~158|cin                                                                                                                                                                                                                   ;
+;   12.534 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y16_N6  ; product[53]~158|cout                                                                                                                                                                                                                  ;
+;   12.534 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y16_N8  ; product[54]~160|cin                                                                                                                                                                                                                   ;
+;   12.592 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y16_N8  ; product[54]~160|cout                                                                                                                                                                                                                  ;
+;   12.592 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y16_N10 ; product[55]~162|cin                                                                                                                                                                                                                   ;
+;   12.650 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y16_N10 ; product[55]~162|cout                                                                                                                                                                                                                  ;
+;   12.650 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y16_N12 ; product[56]~164|cin                                                                                                                                                                                                                   ;
+;   12.708 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y16_N12 ; product[56]~164|cout                                                                                                                                                                                                                  ;
+;   12.708 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y16_N14 ; product[57]~166|cin                                                                                                                                                                                                                   ;
+;   12.766 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y16_N14 ; product[57]~166|cout                                                                                                                                                                                                                  ;
+;   12.766 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y16_N16 ; product[58]~168|cin                                                                                                                                                                                                                   ;
+;   12.824 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y16_N16 ; product[58]~168|cout                                                                                                                                                                                                                  ;
+;   12.824 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y16_N18 ; product[59]~170|cin                                                                                                                                                                                                                   ;
+;   12.882 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y16_N18 ; product[59]~170|cout                                                                                                                                                                                                                  ;
+;   12.882 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y16_N20 ; product[60]~172|cin                                                                                                                                                                                                                   ;
+;   12.940 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y16_N20 ; product[60]~172|cout                                                                                                                                                                                                                  ;
+;   12.940 ;   0.000 ; RR ; IC   ; 2      ; LCCOMB_X30_Y16_N22 ; product[61]~174|cin                                                                                                                                                                                                                   ;
+;   12.998 ;   0.058 ; RF ; CELL ; 1      ; LCCOMB_X30_Y16_N22 ; product[61]~174|cout                                                                                                                                                                                                                  ;
+;   12.998 ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X30_Y16_N24 ; product[62]~176|cin                                                                                                                                                                                                                   ;
+;   13.056 ;   0.058 ; FR ; CELL ; 1      ; LCCOMB_X30_Y16_N24 ; product[62]~176|cout                                                                                                                                                                                                                  ;
+;   13.056 ;   0.000 ; RR ; IC   ; 1      ; LCCOMB_X30_Y16_N26 ; product[63]~178|cin                                                                                                                                                                                                                   ;
+;   13.511 ;   0.455 ; RR ; CELL ; 1      ; LCCOMB_X30_Y16_N26 ; product[63]~178|combout                                                                                                                                                                                                               ;
+;   13.511 ;   0.000 ; RR ; IC   ; 1      ; FF_X30_Y16_N27     ; product[63]~reg0|d                                                                                                                                                                                                                    ;
+;   13.585 ;   0.074 ; RR ; CELL ; 1      ; FF_X30_Y16_N27     ; product[63]~reg0                                                                                                                                                                                                                      ;
++----------+---------+----+------+--------+--------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------+
+; Data Required Path                                                                    ;
++---------+---------+----+------+--------+------------------+---------------------------+
+; Total   ; Incr    ; RF ; Type ; Fanout ; Location         ; Element                   ;
++---------+---------+----+------+--------+------------------+---------------------------+
+; 4.000   ; 4.000   ;    ;      ;        ;                  ; latch edge time           ;
+; 6.481   ; 2.481   ;    ;      ;        ;                  ; clock path                ;
+;   4.000 ;   0.000 ;    ;      ;        ;                  ; source latency            ;
+;   4.000 ;   0.000 ;    ;      ; 1      ; PIN_E1           ; clk                       ;
+;   4.000 ;   0.000 ; RR ; IC   ; 1      ; IOIBUF_X0_Y16_N8 ; clk~input|i               ;
+;   4.516 ;   0.516 ; RR ; CELL ; 1      ; IOIBUF_X0_Y16_N8 ; clk~input|o               ;
+;   4.664 ;   0.148 ; RR ; IC   ; 1      ; CLKCTRL_G2       ; clk~inputclkctrl|inclk[0] ;
+;   4.664 ;   0.000 ; RR ; CELL ; 128    ; CLKCTRL_G2       ; clk~inputclkctrl|outclk   ;
+;   5.993 ;   1.329 ; RR ; IC   ; 1      ; FF_X30_Y16_N27   ; product[63]~reg0|clk      ;
+;   6.474 ;   0.481 ; RR ; CELL ; 1      ; FF_X30_Y16_N27   ; product[63]~reg0          ;
+;   6.481 ;   0.007 ;    ;      ;        ;                  ; clock pessimism removed   ;
+; 6.496   ; 0.015   ;    ; uTsu ; 1      ; FF_X30_Y16_N27   ; product[63]~reg0          ;
++---------+---------+----+------+--------+------------------+---------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

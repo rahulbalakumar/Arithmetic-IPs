@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sat Dec  5 09:24:35 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : run14_matmul_N7
+Top-level Entity Name : systolic_matmul
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 1,728 / 22,320 ( 8 % )
+    Total combinational functions : 1,081 / 22,320 ( 5 % )
+    Dedicated logic registers : 1,659 / 22,320 ( 7 % )
+Total registers : 1659
+Total pins : 5 / 154 ( 3 % )
+Total virtual pins : 1,043
+Total memory bits : 128 / 608,256 ( < 1 % )
+Embedded Multiplier 9-bit elements : 49 / 132 ( 37 % )
+Total PLLs : 0 / 4 ( 0 % )
