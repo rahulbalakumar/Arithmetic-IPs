@@ -23,6 +23,7 @@ No need for gate level optimization.
 | `SRT Divider/` | Divider, performance | Normalised radix-2 SRT, digits {-1, 0, +1}; latency s+5 | Verified at WIDTH = 8 to 128; synthesised |
 | `Matrix Multiplier Maximum Performance/` | Matrix multiply | NxN output-stationary systolic array; latency 3N-2 | Verified at N = 2, 3, 5, 7; synthesised |
 | `synth/` | Synthesis setup | Shared 4 ns clock constraint, registered Booth wrapper, Quartus scripts and results | 15 runs done |
+| `board_calc/` | DE0-Nano demo | 8-bit calculator that runs all five IPs from the switches and shows results on the LEDs | Working on the board |
 | `archive/` | Earlier versions | Kept for reference | Superseded |
 
 Each folder has its own README with the design, interface and verification results.
@@ -72,3 +73,19 @@ Choice: restoring for cost, SRT for performance.
 | 7 | 1,728 | 49 | 159.03 | 19 | 119.47 |
 
 Fmax stays at about 159 MHz for every N, so time per product grows only with the 3N−2 latency, while LEs and multipliers grow roughly as N².
+
+## Board demo (DE0-Nano)
+
+`board_calc/` runs all five IPs on the DE0-Nano at 50 MHz. Two 8-bit numbers are entered on the switches, an IP is chosen, and the LEDs show the result and the measured latency in clock cycles. The IP code is unchanged; only WIDTH is set to 8 (N = 3 for the matrix multiplier, with built-in matrices).
+
+| IP | Operation | Result on the LEDs | Cycles |
+|---|---|---|---|
+| Shift-add | 13 × 11 | 143 | 9 |
+| Booth | 13 × 11 | 143 | 2 (registered inputs and output) |
+| Restoring | 13 ÷ 11 | 1 remainder 2 | 9 |
+| SRT | 13 ÷ 11 | 1 remainder 2 | 9 |
+| Matrix multiplier | 3 × 3 | 9 entries | 7 |
+
+The whole demo uses 1,140 LEs (5 %) and meets timing at 50 MHz with +11.352 ns setup slack (Slow 1200mV 85C) and +0.186 ns hold slack (Fast 1200mV 0C).
+
+To build it, open `board_calc/quartus/calc_gui/calc.qpf` in Quartus and compile. See [board_calc/README.md](board_calc/README.md) for the controls.

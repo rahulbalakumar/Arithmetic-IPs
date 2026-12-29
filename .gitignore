@@ -1,2 +1,9 @@
 *.bak
 synth/work/
+
+# Quartus build output of the board calculator
+board_calc/quartus/calc/
+board_calc/quartus/**/db/
+board_calc/quartus/**/incremental_db/
+board_calc/quartus/**/output_files/
+*.qws

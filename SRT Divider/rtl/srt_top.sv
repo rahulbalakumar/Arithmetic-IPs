@@ -1,7 +1,7 @@
 // Inputs valid: Only in the cycle where 'start' is high
 // Results valid: From the 'done' until the next 'start'
-// Latency: 'done' is high s + 4 cycles after 'start'
-// Busy: High during NORM, RUN and FIX
+// Latency: 'done' is high s + 5 cycles after 'start' (s = leading zeros of the divisor)
+// Busy: High during NORM, RUN, FIX and SHIFT
 // Divide by 0: quotient = all ones, remainder = dividend, div_by_zero = 1
 // 'start' is ignored during 'busy' or during 'done' is high
 

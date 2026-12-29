@@ -1,31 +1,20 @@
-# build.tcl : creates and compiles the DE0-Nano self-test project.
+# build.tcl : creates and compiles the DE0-Nano calculator project (calc_top).
 #
-# Usage (Command Prompt, inside board\quartus):
-#   quartus_sh -t build.tcl              -> W = 32, N = 3, all five IPs
-#   quartus_sh -t build.tcl W N EN       -> e.g.  quartus_sh -t build.tcl 64 5 31
+# Usage (Command Prompt, inside board_calc\quartus):
+#   quartus_sh -t build.tcl
 #
-#   W  : operand width of the four mul/div IPs (8, 16, 32, 64, 128)
-#   N  : matrix size (2, 3, 5, 7)
-#   EN : which IPs to build, sum of  1 shift-add, 2 Booth, 4 restoring, 8 SRT, 16 matrix
-#
-# Output: board_w<W>_n<N>_en<EN>/output_files/board_w<W>_n<N>_en<EN>.sof
-
-set W  32
-set N  3
-set EN 31
-if {[llength $quartus(args)] >= 1} { set W  [lindex $quartus(args) 0] }
-if {[llength $quartus(args)] >= 2} { set N  [lindex $quartus(args) 1] }
-if {[llength $quartus(args)] >= 3} { set EN [lindex $quartus(args) 2] }
+# Output: calc/output_files/calc.sof   (program it with program.bat)
 
 set here [file normalize [file dirname [info script]]]
 set root [file normalize [file join $here .. ..]]
-set name "board_w${W}_n${N}_en${EN}"
+set name "calc"
 
 # ---- source files (packages first) ----
-set ip_files {
+set src_files {
     "Shift Add Multiplier/rtl/mul_pkg.sv"
     "Restoring Divider/rtl/div_pkg.sv"
     "SRT Divider/rtl/srt_pkg.sv"
+    "board_calc/rtl/calc_pkg.sv"
     "Shift Add Multiplier/rtl/mul_ctrl.sv"
     "Shift Add Multiplier/rtl/mul_datapath.sv"
     "Shift Add Multiplier/rtl/mul_top.sv"
@@ -51,17 +40,16 @@ set ip_files {
     "Matrix Multiplier Maximum Performance/parametrized/rtl/skew_top.sv"
     "Matrix Multiplier Maximum Performance/parametrized/rtl/matmul_ctrl.sv"
     "Matrix Multiplier Maximum Performance/parametrized/rtl/systolic_matmul.sv"
-    "board/rtl/reset_sync.sv"
-    "board/rtl/xorshift64.sv"
-    "board/rtl/stim_gen.sv"
-    "board/rtl/test_ctrl.sv"
-    "board/rtl/mul_check.sv"
-    "board/rtl/div_check.sv"
-    "board/rtl/booth_wrap.sv"
-    "board/rtl/harness_mul.sv"
-    "board/rtl/harness_div.sv"
-    "board/rtl/mm_harness.sv"
-    "board/rtl/board_top.sv"
+    "board_calc/rtl/reset_sync.sv"
+    "board_calc/rtl/sync2.sv"
+    "board_calc/rtl/btn_pulse.sv"
+    "board_calc/rtl/ui_ctrl.sv"
+    "board_calc/rtl/lat_count.sv"
+    "board_calc/rtl/booth_wrap.sv"
+    "board_calc/rtl/ip_bank.sv"
+    "board_calc/rtl/matrix_demo.sv"
+    "board_calc/rtl/led_mux.sv"
+    "board_calc/rtl/calc_top.sv"
 }
 
 load_package flow
@@ -72,23 +60,19 @@ cd [file join $here $name]
 project_new $name -overwrite
 set_global_assignment -name FAMILY "Cyclone IV E"
 set_global_assignment -name DEVICE EP4CE22F17C6
-set_global_assignment -name TOP_LEVEL_ENTITY board_top
+set_global_assignment -name TOP_LEVEL_ENTITY calc_top
 set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
 set_global_assignment -name NUM_PARALLEL_PROCESSORS ALL
 set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
-set_global_assignment -name SDC_FILE [file join $here board.sdc]
+set_global_assignment -name SDC_FILE [file join $here calc.sdc]
 
-foreach f $ip_files {
+foreach f $src_files {
     set path [file join $root $f]
     if {![file exists $path]} { puts "ERROR: missing file $path"; exit 1 }
     set_global_assignment -name SYSTEMVERILOG_FILE $path
 }
 
-set_parameter -name W  $W
-set_parameter -name N  $N
-set_parameter -name EN $EN
-
-# ---- DE0-Nano pins (same as the blink test, plus SW) ----
+# ---- DE0-Nano pins ----
 set pins {
     CLOCK_50 PIN_R8
     KEY[0]   PIN_J15   KEY[1] PIN_E1
@@ -102,7 +86,7 @@ foreach {port pin} $pins {
 }
 export_assignments
 
-puts "==== Compiling $name (W=$W, N=$N, EN=$EN) ===="
+puts "==== Compiling $name ===="
 if {[catch {execute_flow -compile} err]} {
     puts "ERROR: compilation failed - see the messages above."
     project_close
